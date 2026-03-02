@@ -4,15 +4,16 @@ import { UndoToast } from './components/UndoToast'
 
 function App() {
   return (
-    <div className="min-h-screen bg-gradient-to-br from-slate-50 to-slate-100 py-8 px-4">
+    <div className="min-h-screen bg-gradient-to-br from-slate-50 via-white to-slate-100 py-8 px-4">
       <div className="max-w-xl mx-auto">
         {/* 标题 */}
-        <header className="text-center mb-8">
-          <h1 className="text-3xl font-bold text-gray-800 mb-2">
-            ✅ 待办事项
+        <header className="text-center mb-8 relative">
+          <div className="absolute -top-4 left-1/2 -translate-x-1/2 w-20 h-20 bg-gradient-to-br from-primary-400 to-primary-600 rounded-full opacity-10 blur-2xl" />
+          <h1 className="text-4xl font-bold bg-gradient-to-r from-primary-600 via-primary-500 to-primary-600 bg-clip-text text-transparent mb-3 relative">
+            待办事项
           </h1>
-          <p className="text-gray-500 text-sm">
-            简洁高效，专注当下
+          <p className="text-gray-400 text-sm tracking-wide">
+            简洁高效 · 专注当下
           </p>
         </header>
 

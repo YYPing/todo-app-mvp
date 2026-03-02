@@ -4,7 +4,7 @@
  */
 
 import { create } from 'zustand'
-import type { Todo, CreateTodoInput, UpdateTodoInput } from '../types/todo'
+import type { Todo, CreateTodoInput, UpdateTodoInput, TodoStatus } from '../types/todo'
 import { getTodos, saveTodos } from '../utils/storage'
 
 interface DeletedItem {
@@ -70,7 +70,7 @@ export const useTodoStore = create<TodoStore>((set, get) => ({
         todo.id === id
           ? {
               ...todo,
-              status: todo.status === 'completed' ? 'pending' : 'completed',
+              status: (todo.status === 'completed' ? 'pending' : 'completed') as TodoStatus,
               updatedAt: new Date().toISOString(),
             }
           : todo
